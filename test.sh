@@ -1,2 +1,0 @@
-echo "ali"
-echo "ali"
